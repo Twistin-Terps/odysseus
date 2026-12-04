@@ -779,7 +779,8 @@ JOB_DIGESTS: dict[tuple[str, str], str] = {
     ("ci.yml", "node-syntax"): "55dfd13112cafc54",
     ("ci.yml", "benchmark-gfm-security"): "99757f8a8db5c019",
     ("pr-description-check.yml", "check-title"): "e52dcb3f71ec2c04",
-    ("secret-scan.yml", "gitleaks"): "e3fc5117ce0496fa",
+    # Download retries/job timeout only; scanner pins, checksum and coverage unchanged.
+    ("secret-scan.yml", "gitleaks"): "b8bcc823a2c9ab28",
     ("workflow-security.yml", "actionlint"): "b10a7bab85e033f1",
     ("workflow-security.yml", "zizmor"): "8ccfabd87badda45",
     ("container-scan.yml", "hadolint"): "dd770a1359f96435",
