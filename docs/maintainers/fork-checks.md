@@ -36,7 +36,7 @@ Do not require these:
 | `dependency-review (PR gate)` | skipped outside the upstream repository, so it proves nothing here |
 | `pip-audit (advisory)`, `Trivy (image scan, advisory)` | advisory; Trivy is also path-filtered |
 | `SearXNG validate (...)` | path-filtered |
-| `ci / PR checks` jobs | the pull-request runs of 2026-12-04 ended in `startup_failure`; cause not established |
+| `ci / PR checks` jobs | `startup_failure` since 2026-12-04; likely GitHub's [default block on `pull_request_target`](https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2) in public repositories from 2026-12-02. Allowing it needs an Actions event policy, an owner security decision |
 | CodeQL | disabled on this fork |
 
 ## Evidence is bound to a commit
