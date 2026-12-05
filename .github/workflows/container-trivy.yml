@@ -50,6 +50,7 @@ jobs:
     name: Trivy (image scan, advisory)
     if: github.event_name != 'push' || github.ref == 'refs/heads/dev'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     # Advisory: a CVE in an upstream package must not block a PR.
     continue-on-error: true
     permissions:
@@ -96,6 +97,7 @@ jobs:
     name: Trivy (image scan + SARIF upload)
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     continue-on-error: true
     permissions:
       contents: read
