@@ -19,6 +19,7 @@ jobs:
     name: Focused test guidance (report-only)
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     continue-on-error: true
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
@@ -72,6 +73,7 @@ jobs:
   python-syntax:
     name: Python syntax (compileall)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
@@ -87,6 +89,7 @@ jobs:
   node-syntax:
     name: JS syntax (node --check)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
@@ -112,6 +115,7 @@ jobs:
     name: Python tests (pytest ${{ matrix.shard }})
     # Keep the namespace/AppArmor setup tied to the audited Ubuntu release.
     runs-on: ubuntu-24.04
+    timeout-minutes: 30
     # Make Python test validation authoritative for the configured scope.
     strategy:
       # Report every failing section in one run instead of cancelling the rest
@@ -276,6 +280,7 @@ jobs:
   benchmark-gfm-security:
     name: Benchmark GFM rendering security
     runs-on: ubuntu-24.04
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:

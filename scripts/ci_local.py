@@ -775,17 +775,17 @@ NOT_RUN: dict[tuple[str, str], str] = {
 # until someone checks the matching check above still mirrors it and updates
 # the digest here.
 JOB_DIGESTS: dict[tuple[str, str], str] = {
-    ("ci.yml", "python-syntax"): "e9416416dcc5925a",
-    ("ci.yml", "node-syntax"): "55dfd13112cafc54",
-    ("ci.yml", "benchmark-gfm-security"): "99757f8a8db5c019",
+    ("ci.yml", "python-syntax"): "9abbc78b4f8cf990",
+    ("ci.yml", "node-syntax"): "e020a3ca0e22d84d",
+    ("ci.yml", "benchmark-gfm-security"): "bea2809472045b4c",
     ("pr-description-check.yml", "check-title"): "e52dcb3f71ec2c04",
-    # Download retries/job timeout only; scanner pins, checksum and coverage unchanged.
+    # Download retries/job timeouts only; scanner pins, checksums and coverage unchanged.
     ("secret-scan.yml", "gitleaks"): "b8bcc823a2c9ab28",
-    ("workflow-security.yml", "actionlint"): "b10a7bab85e033f1",
-    ("workflow-security.yml", "zizmor"): "8ccfabd87badda45",
-    ("container-scan.yml", "hadolint"): "dd770a1359f96435",
-    ("ci.yml", "focused-test-guidance"): "253d96b48d618cfd",
-    ("ci.yml", "python-tests"): "e111dec31e88dbce",
+    ("workflow-security.yml", "actionlint"): "fab5298fbf843c30",
+    ("workflow-security.yml", "zizmor"): "781e1956f1f759de",
+    ("container-scan.yml", "hadolint"): "c0d2178010d78b40",
+    ("ci.yml", "focused-test-guidance"): "e498b8fb63a244e7",
+    ("ci.yml", "python-tests"): "86bc326380c513ab",
 }
 
 
