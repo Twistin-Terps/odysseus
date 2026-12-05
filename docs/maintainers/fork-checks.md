@@ -36,7 +36,7 @@ Do not require these:
 | `dependency-review (PR gate)` | skipped outside the upstream repository, so it proves nothing here |
 | `pip-audit (advisory)`, `Trivy (image scan, advisory)` | advisory; Trivy is also path-filtered |
 | `SearXNG validate (...)` | path-filtered |
-| `ci / PR checks` jobs | `startup_failure` since 2026-12-04; likely GitHub's [default block on `pull_request_target`](https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2) in public repositories from 2026-12-02. Allowing it needs an Actions event policy, an owner security decision |
+| `ci / PR checks` jobs | `startup_failure` since 2026-12-04; confirmed by the run annotation: GitHub's [default block on `pull_request_target`](https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2) in public repositories from 2026-12-02. Allowing it needs an Actions event policy, an owner security decision |
 | CodeQL | disabled on this fork |
 
 ## Evidence is bound to a commit
@@ -44,6 +44,6 @@ Do not require these:
 1. Note the head SHA of the pull request.
 2. Every required check is `SUCCESS` on that SHA. A check that did not start is not a pass.
 3. Someone other than the author reviews that SHA. GitHub cannot enforce this with one owner.
-4. After the owner's approval: `gh pr merge <n> --match-head-commit <sha>`.
+4. After the owner's approval: `gh pr merge <n> --squash --match-head-commit <sha>`.
 
 A merge into `dev` publishes the `:dev` container image unless only documentation changed.
