@@ -28,6 +28,7 @@ These are governance rules, not guarantees that a GitHub permission or branch-pr
 - [Triage](triage.md): turning incoming reports into actionable work.
 - [Testing and releases](testing-and-releases.md): evidence, platform validation, promotion to main.
 - [Documentation](documentation.md): canonical sources, updates, and traceability.
+- [Fork checks](fork-checks.md): owner, required checks and commit-bound evidence for the Twistin-Terps fork.
 
 ## Accountability
 

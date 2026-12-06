@@ -35,6 +35,7 @@ jobs:
     # preview mirrors still run the advisory pip-audit job below.
     if: github.event_name == 'pull_request' && github.repository == 'odysseus-dev/odysseus'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: read
     steps:
@@ -52,6 +53,7 @@ jobs:
   pip-audit:
     name: pip-audit (advisory)
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     # Advisory: report known-vulnerable Python deps without blocking the merge.
     continue-on-error: true
     permissions:
